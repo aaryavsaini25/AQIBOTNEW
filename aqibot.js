@@ -22,3 +22,6 @@ async function enter(){
     img.style.display = "none";
   }
 }
+function reset() {
+  window.location.reload();
+}
