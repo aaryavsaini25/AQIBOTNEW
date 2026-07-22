@@ -74,20 +74,15 @@ html, body {
     overflow: visible;
 }
 
-#search-container {
+#search-container,#search-container2 {
     position: relative;
     display: block;
     width: 760px;
     height: 50px;
-    margin: 0 auto;
+    margin: 0 auto 15px auto; /* Added margin to cleanly separate the stacked bars */
 }
 
-#searchbar {
-    /* no changes to your existing rule, just needs this for the pseudo-element to sit correctly */
-    overflow: visible;
-}
-
-#search-container::before {
+#search-container::before,#search-container2::before {
     content: "";
     position: absolute;
     inset: -3px;
@@ -106,7 +101,9 @@ html, body {
 }
 
 #search-container:has(#searchbar:hover)::before,
-#search-container:has(#searchbar:focus)::before {
+#search-container:has(#searchbar:focus)::before,
+#search-container2:has(#searchbar2:hover)::before,
+#search-container2:has(#searchbar2:focus)::before {
     opacity: 1;
 }
 #result,#result-image {

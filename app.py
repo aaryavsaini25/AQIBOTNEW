@@ -72,6 +72,11 @@ def submit():
     text_lines = []
     if future_year > limit or future_year < drop:
         text_lines.append(f"Please do not enter any year that exceeds {limit} or drops below {drop}.")
+        table_html = yearly_average.to_html(index=False, border=0)
+        message_html = table_html + "".join(f"<p>Year out of bounds</p>" for line in text_lines)
+        return jsonify({
+        "message": message_html,
+    })
     else:
         text_lines.append(f"The predicted AQI for {city} for {future_year} is {predicted_AQI:.2f}.")
 

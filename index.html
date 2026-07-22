@@ -13,13 +13,74 @@
         <p id="description">I predict AQIs for cities in India.</p>
         <p id="description2">How can I help you today?</p>
     </div>
+    
     <div id="search-container">
-        <input type="text" id="searchbar" placeholder="For what city in India should I give the AQI data?(Please spell the city correctly with the correct punctuation and capital letters)">
-        <input type="text" id="searchbar2" placeholder="Enter a year to predict the data for it:">
-        <button id="button" onclick="enter()">
-            <img src="enter.png" alt="enter">
-        </button>
+        <input list="cities" type="text" id="searchbar" placeholder="For what city in India should I give the AQI data?(Please spell the city correctly with the correct punctuation and capital letters)">
+        <datalist id="cities">
+            <option value="Ahmedabad"></option>
+            <option value="Aizawl"></option>
+            <option value="Amaravati"></option>
+            <option value="Amritsar"></option>
+            <option value="Bengaluru"></option>
+            <option value="Bhopal"></option>
+            <option value="Brajrajnagar"></option>
+            <option value="Chandigarh"></option>
+            <option value="Chennai"></option>
+            <option value="Coimbatore"></option>
+            <option value="Delhi"></option>
+            <option value="Ernakulam"></option>
+            <option value="Gurugram"></option>
+            <option value="Guwahati"></option>
+            <option value="Hyderabad"></option>
+            <option value="Jaipur"></option>
+            <option value="Jorapokhar"></option>
+            <option value="Kochi"></option>
+            <option value="Kolkata"></option>
+            <option value="Lucknow"></option>
+            <option value="Mumbai"></option>
+            <option value="Patna"></option>
+            <option value="Shillong"></option>
+            <option value="Talcher"></option>
+            <option value="Thiruvananthapuram"></option>
+            <option value="Visakhapatnam"></option>
+        </datalist>
     </div>
+
+    <div id="search-container2">
+        <input list="years" type="text" id="searchbar2" placeholder="Enter a year to predict the data for it:">
+        <datalist id="years">
+            <option value="2010"></option>
+            <option value="2011"></option>
+            <option value="2012"></option>
+            <option value="2013"></option>
+            <option value="2014"></option>
+            <option value="2015"></option>
+            <option value="2016"></option>
+            <option value="2017"></option>
+            <option value="2018"></option>
+            <option value="2019"></option>
+            <option value="2020"></option>
+            <option value="2021"></option>
+            <option value="2022"></option>
+            <option value="2023"></option>
+            <option value="2024"></option>
+            <option value="2025"></option>
+            <option value="2026"></option>
+            <option value="2027"></option>
+            <option value="2028"></option>
+            <option value="2029"></option>
+            <option value="2030"></option>
+            <option value="2031"></option>
+        </datalist>
+    </div>
+
+    <button id="button" onclick="enter()">
+        <img src="enter.png" alt="enter">
+    </button>
+    
+    <br>
+    <br>
+    <br>
     <div id="result"></div>
     <img id="result-image" alt="" style="display:none; max-width:100%;">
     <br>
